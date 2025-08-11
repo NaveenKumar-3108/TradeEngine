@@ -1,0 +1,6 @@
+PostgresServer= "localhost"
+PostgresPort= 5432
+PostgresUser= "postgres"
+PostgresPassword = "Root"
+PostgresDatabase = "postgres"
+PostgresDBType = "postgres"

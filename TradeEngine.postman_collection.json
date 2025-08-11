@@ -1,0 +1,124 @@
+{
+	"info": {
+		"_postman_id": "b93c9bd8-47a3-46ce-9199-2f3df42bfdf7",
+		"name": "TradeEngine",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "27554195"
+	},
+	"item": [
+		{
+			"name": "pairs",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"base\":\"BTC\",\r\n    \"quote\":\"EURO\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:29105/api/pairs",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "29105",
+					"path": [
+						"api",
+						"pairs"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "orders",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"pair\": \"BTC/USD\",\r\n  \"side\": \"sell\",\r\n  \"price\": 29500.00,\r\n  \"quantity\": 0.2,\r\n  \"user_id\": 104\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:29105/api/orders",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "29105",
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "orderbook",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:29105/api/orderbook?pair=BTC/USD&depth=10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "29105",
+					"path": [
+						"api",
+						"orderbook"
+					],
+					"query": [
+						{
+							"key": "pair",
+							"value": "BTC/USD"
+						},
+						{
+							"key": "depth",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "orders",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:29105/api/orders?user_id=104",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "29105",
+					"path": [
+						"api",
+						"orders"
+					],
+					"query": [
+						{
+							"key": "user_id",
+							"value": "104"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
