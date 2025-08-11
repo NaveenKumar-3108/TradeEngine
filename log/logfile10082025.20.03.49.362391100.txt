@@ -1,0 +1,6 @@
+2025/08/10 20:03:49 {localhost 5432 postgres Root postgres postgres postgres} postgres config postgres
+2025/08/10 20:03:49 connected successfully
+2025/08/10 20:04:20 GetUserOrders(+)
+2025/08/10 20:04:20 UserOrders(+)
+2025/08/10 20:04:20 UserOrders(-)
+2025/08/10 20:04:20 GetUserOrders(-)
