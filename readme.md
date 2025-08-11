@@ -12,7 +12,7 @@ Place limit order
 ### 1. Clone the Repository
 
 ```bash
-git clone 
+git clone https://github.com/NaveenKumar-3108/TradeEngine.git
 ```
 
 ### 2. Configure the Database
